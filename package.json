@@ -1,0 +1,15 @@
+{
+  "name": "royal-fortune-casino",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Royal Fortune Casino social casino demo",
+  "scripts": {
+    "build": "echo 'Static web app ready for Capacitor packaging'"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
